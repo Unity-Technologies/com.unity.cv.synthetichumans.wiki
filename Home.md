@@ -8,7 +8,7 @@ Install the Synthetic Humans package into an existing project. Recommended for u
 
 # Tutorials
 
-**IMPORTANT: These tutorials were written for version [CS3186](https://github.com/Unity-Technologies/com.unity.cv.synthetichumans/releases/tag/CS3097) of the Synthetic Humans package, and may not fully match older or newer versions.**
+**IMPORTANT: These tutorials were written for version [CS3186](https://github.com/Unity-Technologies/com.unity.cv.synthetichumans/releases/tag/CS3186) of the Synthetic Humans package, and may not fully match older or newer versions.**
 
 **[Tutorial: Introduction to Synthetic Humans](Synthetic-Humans-Tutorial)**
 

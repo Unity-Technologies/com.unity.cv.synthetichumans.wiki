@@ -115,6 +115,7 @@ We will now use the **Sitting Placer**. This Placer will handle the task of plac
 The first step is to add a new navigable Area for sitting.
 
 :green_circle: From the Unity editor menus select **Window -> AI -> Navigation** and select the **Areas** tab.
+
 :green_circle: Type "Sitting" in the the first empty field. This defines a new area.
 
 <p align="center">

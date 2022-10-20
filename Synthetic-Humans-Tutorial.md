@@ -2,7 +2,7 @@
 <img src="./Images/banner.png">
 </p>
 
-**IMPORTANT NOTE: This tutorial matches Synthetic Humans release version [CS3097](https://github.com/Unity-Technologies/com.unity.cv.synthetichumans/releases/tag/CS3097) and Perception release version [0.16.0-preview.2](https://github.com/Unity-Technologies/perception/releases/tag/RC-0.16.0-preview.2)**
+**IMPORTANT NOTE: This tutorial matches Synthetic Humans release version [CS3186](https://github.com/Unity-Technologies/com.unity.cv.synthetichumans/releases/tag/CS3186) and Perception release version [0.16.0-preview.2](https://github.com/Unity-Technologies/perception/releases/tag/RC-0.16.0-preview.2)**
 
 This tutorial provides step-by-step instructions for integrating the Synthetic Humans package into your Unity project and generating humans. We will start by downloading and installing Unity Editor and the required packages. We will then use the sample assets provided by the Synthetic Humans package to generate diverse humans and situate them into our simulation using a variety of placement techniques.
 
@@ -310,7 +310,7 @@ If you are already familiar with Perception, you'll know that objects need to ha
 <img width = "500" src="./Images/labeled.png">
 </p>
 
-:green_circle: To navigate to the location in which your dataset is stored, click **Show Folder** on the Perception Camera. The dataset is produced in SOLO format. Each Iteration of the Scenario is captured in one `sequence.X` folder. Have a look at the contents of a few such folders to see what the data looks like. For documentation on the SOLO format, [check out this page](https://github.com/Unity-Technologies/perception/blob/main/com.unity.perception/com.unity.perception/Documentation~/SoloSchema/Solo_Schema.md).
+:green_circle: To navigate to the location in which your dataset is stored, click **Show Folder** on the Perception Camera. The dataset is produced in SOLO format. Each Iteration of the Scenario is captured in one `sequence.X` folder. Have a look at the contents of a few such folders to see what the data looks like. For documentation on the SOLO format, [check out this page](https://github.com/Unity-Technologies/perception/blob/main/com.unity.perception/com.unity.perception/Documentation%7E/Schema/SoloSchema.md).
 
 
 This concludes the introductory tutorial to the Synthetic Humans package. If you encountered any problems while following this tutorial, please contact the Unity CV Synthetic Humans team on Slack. We encourage you to browse through the rest of the pages in the Synthetic Humans wiki to learn about the rest of the tools and features the package provides.

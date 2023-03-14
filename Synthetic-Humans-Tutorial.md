@@ -17,7 +17,7 @@ The steps included in this tutorial are:
 - [Step 5: Use a Variety of Placement Methods](#step-5-use-a-variety-of-placement-methods)
 - [Step 6: Add Labelers and Generate a CV dataset](#step-6-add-labelers-and-generate-a-cv-dataset)
 
-> :information_source: If you face any problems while following this tutorial, please contact the Unity CV Synthetic Humans team on Slack.
+> :information_source: If you face any problems while following this tutorial, please contact the Unity CV team at computer-vision@unity3d.com
 
 ## Step 1: Download Unity and Create a New Project
 

@@ -7,7 +7,7 @@ Before starting, ensure that you have installed and properly set up both git and
 To install Perception, go into your Unity project's `Packages/manifest.json` file and add the following entry to the `dependencies` section:
 
 ```
-"com.unity.perception": "https://github.com/Unity-Technologies/perception.git?path=/com.unity.perception/com.unity.perception#<TAG, BRANCH, OR COMMIT OF DESIRED PERCEPTION RELEASE>",
+"com.unity.perception": "https://github.com/Unity-Technologies/com.unity.perception.git?path=/com.unity.perception#1.0.0-preview.1",
 ```
 
 **Note:** You can replace the tag at the end of the link with any other tag or branch name from the git repository. To use the `main` branch directly, you can remove the tag at the end. 

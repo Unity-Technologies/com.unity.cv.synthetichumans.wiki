@@ -2,13 +2,9 @@
 <img src="./Images/banner.png">
 </p>
 
-**IMPORTANT NOTE: This tutorial matches Synthetic Humans release version [CS3186](https://github.com/Unity-Technologies/com.unity.cv.synthetichumans/releases/tag/CS3186) and Perception release version [0.16.0-preview.2](https://github.com/Unity-Technologies/perception/releases/tag/RC-0.16.0-preview.2)**
-
 This tutorial provides step-by-step instructions for integrating the Synthetic Humans package into your Unity project and generating humans. We will start by downloading and installing Unity Editor and the required packages. We will then use the sample assets provided by the Synthetic Humans package to generate diverse humans and situate them into our simulation using a variety of placement techniques.
 
 The Synthetic Humans package relies on the [Unity Perception Package](https://github.com/Unity-Technologies/com.unity.perception) to facilitate human generation and randomization. Thus, if you are not already familiar with the Perception package, **we strongly recommend completing the [main tutorial](https://github.com/Unity-Technologies/perception/blob/main/com.unity.perception/com.unity.perception/Documentation~/Tutorial/TUTORIAL.md) and the [human labeling tutorial](https://github.com/Unity-Technologies/perception/blob/main/com.unity.perception/com.unity.perception/Documentation~/HumanPose/TUTORIAL.md) offered with the Perception package before diving into Synthetic Humans.**
-
-> :information_source: To use the Synthetic Humans package, you need access to the latest versions of the Perception package which are not publicly available. Please contact computer-vision@unity3d.com to gain access.
 
 **Throughout the tutorial, lines starting with :green_circle: denote the individual actions you will need to perform in order to progress through the tutorial. The rest of the text will provide additional context and explanation around the actions. If in a hurry, you can just follow the actions!**
 

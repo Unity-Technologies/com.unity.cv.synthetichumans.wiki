@@ -17,7 +17,7 @@ The steps included in this tutorial are:
 - [Step 5: Use a Variety of Placement Methods](#step-5-use-a-variety-of-placement-methods)
 - [Step 6: Add Labelers and Generate a CV dataset](#step-6-add-labelers-and-generate-a-cv-dataset)
 
-> :information_source: If you face any problems while following this tutorial, please contact the Unity CV team at computer-vision@unity3d.com
+> :information_source: If you face any problems while following this tutorial, please contact the Unity CV team at computer-vision[at]unity3d.com
 
 ## Step 1: Download Unity and Create a New Project
 
@@ -309,7 +309,7 @@ If you are already familiar with Perception, you'll know that objects need to ha
 :green_circle: To navigate to the location in which your dataset is stored, click **Show Folder** on the Perception Camera. The dataset is produced in SOLO format. Each Iteration of the Scenario is captured in one `sequence.X` folder. Have a look at the contents of a few such folders to see what the data looks like. For documentation on the SOLO format, [check out this page](https://github.com/Unity-Technologies/perception/blob/main/com.unity.perception/com.unity.perception/Documentation%7E/Schema/SoloSchema.md).
 
 
-This concludes the introductory tutorial to the Synthetic Humans package. If you encountered any problems while following this tutorial, please contact the Unity CV Synthetic Humans team on Slack. We encourage you to browse through the rest of the pages in the Synthetic Humans wiki to learn about the rest of the tools and features the package provides.
+This concludes the introductory tutorial to the Synthetic Humans package. If you encountered any problems while following this tutorial, please contact the Unity CV team computer-vision[at]unity3d.com. We encourage you to browse through the rest of the pages in the Synthetic Humans wiki to learn about the rest of the tools and features the package provides.
 
 
 **Check out the [Advanced Placement Tutorial](Advanced-Placement-Tutorial) to learn how to use NavMeshes and Placers to place humans into environments realistically.**

@@ -1,5 +1,5 @@
 <p align="center">
-<img src="../Images/banner.png">
+<img src="https://github.com/Unity-Technologies/com.unity.cv.synthetichumans/blob/main/Documentation~/Images/banner.png">
 </p>
 
 This tutorial provides step-by-step instructions for integrating the Synthetic Humans package into your Unity project and generating humans. We will start by downloading and installing Unity Editor and the required packages. We will then use the sample assets provided by the Synthetic Humans package to generate diverse humans and situate them into our simulation using a variety of placement techniques.

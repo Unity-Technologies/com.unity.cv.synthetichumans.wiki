@@ -86,7 +86,7 @@ The Inspector UI for **PlacementRooms** now looks like this:
 
 This is the object on which humans will be placed using the **Bound-based Ground Placer** as we discussed above. You need to add two components to this object.
 
-:green_circle: Add a **NavMesh Modifier** component to the **Floor** object and make sure **Area** is set to **NavMesh Modifier**.
+:green_circle: Add a **NavMesh Modifier** component to the **Floor** object.
 
 :green_circle: Enable **Override Area** and set the **Area Type** to **Walkable**.
 

@@ -28,7 +28,7 @@ An alternative approach is to first install [_**Unity Hub**_](https://unity3d.co
 :green_circle: Open Unity or Unity Hub and create a new project with the Unity version you just downloaded and choose the **3D (HDRP) Core** template. You will first need to download the template as shown below. Name your new project **Synthetic Humans Tutorial**.
 
 <p align="center">
-<img width = "600" src="../Images/hdrp_template.png">
+<img width = "600" src="./Images/hdrp_template.png">
 </p>
 
 The project will be created and opened in Unity Editor.

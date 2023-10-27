@@ -71,7 +71,7 @@ Synthetic Humans uses a specific HDRP skin diffusion profile to control how huma
 :green_circle: Open **Edit** -> **Project Settings** -> **Graphics** -> **HDRP Global Settings**. 
 
 <p align="center">
-<img width = "700" src="../Images/skin-profile.png">
+<img width = "700" src="./Images/skin-profile.png">
 </p>
 
 :green_circle: Click **+** on the list under **Diffusion Profile Assets**. Note that your list might contain more items, which is OK.
@@ -93,7 +93,7 @@ To ensure we get clear blur-free images, we need to disable motion blur. HDRP pr
 
 
 <p align="center">
-<img src="../Images/volume-blur.png" width="500"/>
+<img src="./Images/volume-blur.png" width="500"/>
 </p>  
 
 Installations and settings are now done! We are ready to jump into a Scene. 
@@ -120,7 +120,7 @@ At the start of the Scenario, a number of humans are generated (**Human Pool Siz
 The Scenario should now look like this:
 
 <p align="center">
-<img width = "500" src="../Images/human-gen-rand-1.png">
+<img width = "500" src="./Images/human-gen-rand-1.png">
 </p>
 
 It's time to see some results!
@@ -130,7 +130,7 @@ It's time to see some results!
 You should see diverse humans being generated and shown at the center of the **Game** view:
 
 <p align="center">
-<img width = "500" src="../Images/gif1.gif">
+<img width = "500" src="./Images/gif1.gif">
 </p>
 
 >:information_source: The images and gifs in this tutorial were captured using a **1280 x 960** resolution for the Game view. You can use an identical aspect ratio to get similar output.
@@ -140,7 +140,7 @@ Let's have a look at how this is working. Human Generation Config assets are scr
 A number of other settings and properties are specified here as well. The **Base Prefab** lets you start from an existing prefab to create humans. For example, this can come in handy if you need to have a certain RandomizerTag component on all of the generated humans. The image below shows an example Human Generation Config. Here, the selected Asset Pool is the default one that comes with Synthetic Humans, named `DefaultSyntheticHumanAssetPool`. The selected base Prefab is named `HumanBase_TransformPlacement` and comes with the samples you imported earlier. 
 
 <p align="center">
-<img width = "500" src="../Images/sample-human-config.png">
+<img width = "500" src="./Images/sample-human-config.png">
 </p>
 
 
@@ -180,13 +180,13 @@ We are using the extreme ends of the available ranges to clearly see the differe
 The Randomizer should look like this:
 
 <p align="center">
-<img width = "500" src="../Images/two-human-configs.png">
+<img width = "500" src="./Images/two-human-configs.png">
 </p>
 
 :green_circle: Click **▷** again. This time, about 20% of the generated humans will be short and slim women, and 80% will be tall and slim women. 
 
 <p align="center">
-<img width = "500" src="../Images/gif2.gif">
+<img width = "500" src="./Images/gif2.gif">
 </p>
 
 
@@ -210,7 +210,7 @@ Leave the other settings as they are. With these values, we randomly move the hu
 :green_circle: Click **▷**. You will see 5 humans generated in each Iteration, randomly spread out in a 3x3x3 volume:
 
 <p align="center">
-<img width = "500" src="../Images/gif3.gif">
+<img width = "500" src="./Images/gif3.gif">
 </p>
 
 :green_circle: Add **Synthetic Human Animation Randomizer** to your Scenario. 
@@ -222,7 +222,7 @@ The pool of animations to choose from depends on the Synthetic Human Animation R
 :green_circle: Click **▷** to see the humans receive random animations:
 
 <p align="center">
-<img width = "500" src="../Images/gif4.gif">
+<img width = "500" src="./Images/gif4.gif">
 </p>
 
 The Synthetic Humans package also comes with a Randomizer for placing objects in specific positions. This Randomizer is named **Point List Placement Randomizer**. It takes a list of Game Objects and uses their positions to place objects tagged with `PointListPlacementRandomizerTag`. This Randomizer also has the ability to randomly shift objects and randomize their rotation. 
@@ -249,7 +249,7 @@ The Scene contains an object named **PointPlacementAnchors**, which contains fou
 
 The Randomizer now looks like this:
 <p align="center">
-<img width = "400" src="../Images/point-list-rand.png">
+<img width = "400" src="./Images/point-list-rand.png">
 </p>
 
 With these settings, the Randomizer will only rotate the generated humans and not move their position. 
@@ -259,7 +259,7 @@ With these settings, the Randomizer will only rotate the generated humans and no
 The humans will be placed on the 4 predefined positions you added to the Randomizer, and will have their rotations randomized.
 
 <p align="center">
-<img width = "500" src="../Images/gif5.gif">
+<img width = "500" src="./Images/gif5.gif">
 </p>
 
 > :information_source: Since we have only 4 anchor points and 5 humans to place, there will be a warning in the Console tab, saying that some of the points will be reused. In this case, the bottom left anchor point will always have two humans around it, since the Randomizer goes through the points sequentially and places humans.
@@ -303,7 +303,7 @@ If you are already familiar with Perception, you'll know that objects need to ha
 :green_circle: Click **▷**. You will see the instance segmentation and keypoints outputs overlaid on the Game view.
 
 <p align="center">
-<img width = "500" src="../Images/labeled.png">
+<img width = "500" src="./Images/labeled.png">
 </p>
 
 :green_circle: To navigate to the location in which your dataset is stored, click **Show Folder** on the Perception Camera. The dataset is produced in SOLO format. Each Iteration of the Scenario is captured in one `sequence.X` folder. Have a look at the contents of a few such folders to see what the data looks like. For documentation on the SOLO format, [check out this page](https://github.com/Unity-Technologies/perception/blob/main/com.unity.perception/com.unity.perception/Documentation%7E/Schema/SoloSchema.md).

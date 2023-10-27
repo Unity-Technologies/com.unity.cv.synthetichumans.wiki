@@ -90,7 +90,7 @@ This is the object on which humans will be placed using the **Bound-based Ground
 
 :green_circle: Enable **Override Area** and set the **Area Type** to **Walkable**.
 
-:green_circle: Add a **Ground Placer Tag** component to the **Floor** object.
+:green_circle: Add a **Ground Placer Tag** component to the **Floor** object and make sure **Area** is set to **NavMesh Modifier**.
 
 :green_circle: You can now bake a test NavMesh to confirm that the correct settings have been applied. 
 
